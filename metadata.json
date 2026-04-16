@@ -1,0 +1,5 @@
+{
+  "name": "Medicteit",
+  "description": "A post-case learning companion that transforms virtual patient interview feedback into personalized study materials including flashcards, MCQs, and coaching exercises.",
+  "requestFramePermissions": ["microphone"]
+}
